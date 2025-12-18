@@ -1,0 +1,28 @@
+@charset "UTF-8";
+table{
+	font-family: Arial,Helvetica,sans-serif;
+	border-collapse: collapse;
+	width:100%;
+	text-align:center;
+	align-items:center;
+}
+
+td,th{
+	border:1px solid #add;
+	padding:8px;
+	text-align:center;
+	align-items:center;
+}
+
+tr:nth-child(even){
+	background-color: #ddd;
+}
+
+th{
+	padding-top:12px;
+	padding-bottom:12px;
+	text-align:left;
+	background-color:#04AA6D;
+	color:white;
+	
+}
